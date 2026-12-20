@@ -16,6 +16,19 @@ ROOT = Path(__file__).parent
 STATE = ROOT / "state" / "pages.json"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 KEYWORDS = re.compile(r"(2027|jetzt (buchen|reservieren)|reservierung (ist )?(geöffnet|offen|freigeschaltet)|verfügbar|freie (plätze|tische))", re.I)
+# Arten von Neuigkeiten, nach Wichtigkeit
+KINDS = [
+    ("OFFEN", re.compile(r"(jetzt (buchen|reservieren)|(reservierung|portal)\w* (ist )?(jetzt )?(geöffnet|offen|freigeschaltet)|^\+?\s*(oktoberfest|wiesn) 2027\s*$|verbindlich buchen|tisch(e)? (ausw|buch))", re.I)),
+    ("SPONTAN", re.compile(r"(restpl[äa]tz|restkontingent|storn|kurzfristig|spontan|last.?minute|wieder (frei|verfügbar)|freie (plätze|tische)|weiterverkauf|tagesreservierung)", re.I)),
+    ("DATUM", re.compile(r"((ab|am|voraussichtlich|ab dem)\s+(dem\s+)?(\d{1,2}\.\s*(\d{1,2}\.|januar|februar|märz|april|mai|juni|juli)|anfang|mitte|ende|januar|februar|märz|april|mai|juni|juli|frühjahr)|\d{1,2}\.\d{1,2}\.(20)?27|\d{1,2}[:.]\d{2}\s*uhr)", re.I)),
+]
+
+
+def classify(lines):
+    for kind, rx in KINDS:
+        if any(rx.search(l) for l in lines):
+            return kind
+    return "ÄNDERUNG"
 
 
 def fetch_text(url):
@@ -61,19 +74,26 @@ def main():
         group, name, url = line.split("\t")
         if only and group != only:
             continue
+        old = state.get(url)
         try:
             text = fetch_text(url)
-        except Exception as e:  # Seite down: nicht als Änderung melden
+        except Exception as e:  # Seite down: merken, aber nicht als Änderung melden
             print(f"FEHLER {name}: {e}")
+            if old:
+                old["error"] = str(e)[:200]
+                old["errors"] = old.get("errors", 0) + 1
+            else:
+                state[url] = {"name": name, "hash": "", "text": "", "error": str(e)[:200], "errors": 1}
             continue
         h = hashlib.sha256(text.encode()).hexdigest()
-        old = state.get(url)
-        if old and old["hash"] != h:
+        if old and not old["hash"]:  # Seite war bisher nie erreichbar, jetzt schon
+            changes.append(("OFFEN" if KEYWORDS.search(text) else "ÄNDERUNG", name, url, ["Seite ist jetzt erreichbar:"] + text.splitlines()[:40]))
+        elif old and old["hash"] != h:
             diff = [d for d in difflib.unified_diff(old["text"].splitlines(), text.splitlines(), lineterm="", n=0)
                     if d[:1] in "+-" and not d.startswith(("+++", "---"))]
-            hot = any(KEYWORDS.search(d) for d in diff if d.startswith("+"))
-            changes.append((hot, name, url, diff[:40]))
-        state[url] = {"name": name, "hash": h, "text": text}
+            kind = classify([d for d in diff if d.startswith("+")])
+            changes.append((kind, name, url, diff[:40]))
+        state[url] = {"name": name, "hash": h, "text": text, "error": None, "errors": 0}
         print(f"ok {name}")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
@@ -84,10 +104,12 @@ def main():
         return
     if not changes:
         return
-    changes.sort(key=lambda c: not c[0])
-    hot_names = [c[1] for c in changes if c[0]]
-    subject = ("🍺 WIESN: " + ", ".join(hot_names) if hot_names else "Wiesn-Wächter: Änderung bei " + ", ".join(c[1] for c in changes))[:150]
-    body = "\n\n".join(f"{'!!! ' if hot else ''}{name}\n{url}\n" + "\n".join(diff) for hot, name, url, diff in changes)
+    rank = {"OFFEN": 0, "SPONTAN": 1, "DATUM": 2, "ÄNDERUNG": 3}
+    label = {"OFFEN": "🍺 BUCHBAR", "SPONTAN": "🎟️ Restplätze/spontan", "DATUM": "📅 Termin angekündigt", "ÄNDERUNG": "Änderung"}
+    changes.sort(key=lambda c: rank[c[0]])
+    top = changes[0][0]
+    subject = (f"{label[top]}: " + ", ".join(c[1] for c in changes if c[0] == top))[:150]
+    body = "\n\n".join(f"[{label[kind]}] {name}\n{url}\n" + "\n".join(diff) for kind, name, url, diff in changes)
     send_mail(subject, body)
 
 

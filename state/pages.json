@@ -232,8 +232,8 @@
  },
  "https://reservierung.festhalle-schottenhamel.de/neue-reservierung": {
   "name": "Schottenhamel Portal",
-  "hash": "09121b2d71eb94d1189db119c8df1c318c3e02f2a9e9aeb855c49aa19c0dd66d",
-  "text": "Neue Reservierung - Schottenhamel\nStartseite\nNeue Reservierung\nMeine Reservierungen\nStartseite\nNeue Reservierung\nMeine Reservierungen\nIhre Reservierung in der Schottenhamel Festhalle\nIm Folgenden können Sie die Verfügbarkeiten für Reservierungen in der Schottenhamel Festhalle prüfen und\nverbindlich\nbuchen.\nBitte beachten Sie, dass aufgrund unserer vorgemerkten Stammkunden keine Abendreservierungen zur Verfügung stehen.\nVeranstaltung\nWählen Sie eine Option\nOktoberfest 2027\nWeiter\n© 2026 Festhalle Schottenhamel GmbH & Co. OHG\nImpressum\nAGB\nDatenschutzerklärung\nPowered by",
+  "hash": "846aa171d1e40bf4143c32bb6fa6bffb51ce1d8437ba466e87009f28d544099f",
+  "text": "Neue Reservierung - Schottenhamel\nStartseite\nNeue Reservierung\nMeine Reservierungen\nStartseite\nNeue Reservierung\nMeine Reservierungen\nIhre Reservierung in der Schottenhamel Festhalle\nIm Folgenden können Sie die Verfügbarkeiten für Reservierungen in der Schottenhamel Festhalle prüfen und\nverbindlich\nbuchen.\nBitte beachten Sie, dass aufgrund unserer vorgemerkten Stammkunden keine Abendreservierungen zur Verfügung stehen.\nDatum\nWählen Sie eine Option\nMontag, 20.09.2027\nDienstag, 21.09.2027\nMittwoch, 22.09.2027\nDonnerstag, 23.09.2027\nFreitag, 24.09.2027\nMontag, 27.09.2027\nDienstag, 28.09.2027\nMittwoch, 29.09.2027\nDonnerstag, 30.09.2027\nFreitag, 01.10.2027\nWeiter\n© 2026 Festhalle Schottenhamel GmbH & Co. OHG\nImpressum\nAGB\nDatenschutzerklärung\nPowered by",
   "error": null,
   "errors": 0
  },
@@ -305,6 +305,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 218
+  "errors": 219
  }
 }

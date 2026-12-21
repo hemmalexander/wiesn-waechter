@@ -47,26 +47,45 @@ def fetch_text(url):
     return text
 
 
+def send_push(subject, body):
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        return
+    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body[:3500].encode(), method="POST",
+                                 headers={"Title": subject.encode("ascii", "ignore").decode().strip() or "Wiesn-Waechter", "Priority": "high"})
+    try:
+        urllib.request.urlopen(req, timeout=20)
+    except Exception as e:
+        print("Push fehlgeschlagen:", e)
+
+
 def send_mail(subject, body):
-    user, pw, to = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD"), os.environ.get("MAIL_TO")
-    if not (user and pw and to):
-        # Ohne Gmail-Passwort: GitHub-Issue anlegen, GitHub schickt dann die Mail
-        token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
-        if token and repo:
+    send_push(subject, body)
+    # Immer als GitHub-Issue festhalten (Verlauf)
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if token and repo:
+        try:
             req = urllib.request.Request(f"https://api.github.com/repos/{repo}/issues", method="POST",
                 data=json.dumps({"title": subject, "body": body[:60000]}).encode(),
                 headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
             urllib.request.urlopen(req, timeout=30)
-        print(subject + "\n" + body)
-        return
-    msg = MIMEText(body, "plain", "utf-8")
-    msg["Subject"], msg["From"], msg["To"] = subject, user, to
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(user, pw)
-        s.send_message(msg)
+        except Exception as e:
+            print("Issue fehlgeschlagen:", e)
+    # Direkt an Gmail, wenn das App-Passwort hinterlegt ist
+    user, pw, to = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD"), os.environ.get("MAIL_TO")
+    if user and pw and to:
+        msg = MIMEText(body, "plain", "utf-8")
+        msg["Subject"], msg["From"], msg["To"] = subject, user, to
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
+            smtp.login(user, pw)
+            smtp.send_message(msg)
+    print(subject + "\n" + body)
 
 
 def main():
+    if os.environ.get("TESTMAIL") == "true":
+        send_mail("Wiesn-Wächter: Testmail", "Wenn du das liest, kommen Wächter-Meldungen direkt bei dir an.")
+        return
     only = sys.argv[1] if len(sys.argv) > 1 else None  # "gross" oder "klein"
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     first_run = not state

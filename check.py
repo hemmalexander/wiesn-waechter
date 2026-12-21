@@ -41,7 +41,10 @@ def fetch_text(url):
     lines = [re.sub(r"\s+", " ", l).strip() for l in text.splitlines()]
     # Zeilen ohne Inhalt und typisches Rauschen (Cookie-Banner, Zeitstempel) weglassen
     lines = [l for l in lines if len(l) > 2 and not re.search(r"cookie|\d{1,2}:\d{2}:\d{2}", l, re.I)]
-    return "\n".join(lines)
+    text = "\n".join(lines)
+    if len(text) < 400 and re.search(r"(einen moment bitte|anfrage geprüft|checking your browser|just a moment)", text, re.I):
+        raise RuntimeError("Bot-Prüfseite statt Inhalt")  # nicht als Änderung werten
+    return text
 
 
 def send_mail(subject, body):

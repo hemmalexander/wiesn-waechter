@@ -27,7 +27,8 @@ jobs:
         run: |
           git config user.name "wiesn-waechter"
           git config user.email "actions@users.noreply.github.com"
-          for i in $(seq 1 66); do
+          for i in $(seq 1 64); do
+            start=$(date +%s)
             echo "=== Durchgang $i: $(date -u +%H:%M) UTC ==="
             python3 check.py || echo "check.py fehlgeschlagen"
             git add state/pages.json
@@ -35,7 +36,8 @@ jobs:
               git commit -q -m "Stand aktualisiert"
               for t in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
             fi
-            [ "$i" -lt 66 ] && sleep 300
+            rest=$(( 300 - ($(date +%s) - start) ))
+            [ "$i" -lt 64 ] && [ "$rest" -gt 0 ] && sleep "$rest"
           done
       - name: Nächsten Lauf starten
         if: always()

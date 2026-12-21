@@ -2957,7 +2957,7 @@
    "fd2a5918e608"
   ],
   "error": "HTTP Error 502: Proxy Error",
-  "errors": 7
+  "errors": 8
  },
  "http://kalbsbraterei.de": {
   "name": "Kalbsbraterei",
@@ -3011,8 +3011,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": "timed out",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -3943,6 +3943,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 278
+  "errors": 279
  }
 }

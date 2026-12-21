@@ -122,8 +122,8 @@
   "name": "Café Theres",
   "hash": "372834d2e576c3db88507321e41a78aabee030c1842e4d498d75ae7913082847",
   "text": "RESERVIEREN - Cafe Theres auf dem Oktoberfest\nRESERVIEREN\nKONTAKT\nÜBER UNS\nGESCHICHTE\nFEIERN\nJOBS\nÜBER UNS\nGESCHICHTE\nFEIERN\nJOBS\nRESERVIEREN\nKONTAKT\nDas Oktoberfest 2026 findet vom 19.09.2026 bis 04.10.2026 statt.\nWir nehmen ab jetzt\nReservierungen für die Wiesn 2026 an\nHier Reservieren\nBitte beachten Sie:\nBitte beachten Sie, dass wir in unserem Wein- und Café-Zelt kein Bier ausschenken dürfen. Dafür genießen Sie bei uns ausgesuchte Weine, Prosecco, Sekt, Champagner, frische Cocktails und Longdrinks, sowie eine große Auswahl an Kaffeegetränken und alkoholfreien Getränken. Unsere hausgemachten, täglich direkt auf der Wiesn frisch gebackenen Torten und Kuchen sowie herzhafte kleine warme und kalte Gerichte runden unser Programm ab.\nZu den vollständigen Reservierungsbestimmungen\nÖffnungszeiten\nSamstag - Sonntag und Feiertag von 09.00 - 23.00 Uhr\nMontag - Freitag von\n10.00 - 23.00 Uhr\n(nur auf dem Oktoberfest)\nKontakt\nTheresienwiese, Straße 3\ninfo@cafe-theres.de\nwww.cafe-theres.de\nHome\nÜber Uns\nFeiern\nGeschichte\nJobs\nReservierungsbestimmungen\nCopyright - Cafe Theres´ - Das Cafe und Weinzelt auf dem Oktoberfest\nImpressum\nDatenschutz\nKontakt\nSie sehen gerade einen Platzhalterinhalt von\nFacebook\n. Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.\nMehr Informationen\nInhalt entsperren\nErforderlichen Service akzeptieren und Inhalte entsperren\nSie sehen gerade einen Platzhalterinhalt von\nInstagram\n. Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.\nMehr Informationen\nInhalt entsperren\nErforderlichen Service akzeptieren und Inhalte entsperren\nSie sehen gerade einen Platzhalterinhalt von\n. Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.\nMehr Informationen\nInhalt entsperren\nErforderlichen Service akzeptieren und Inhalte entsperren\nSie müssen den Inhalt von\nreCAPTCHA\nladen, um das Formular abzuschicken. Bitte beachten Sie, dass dabei Daten mit Drittanbietern ausgetauscht werden.\nMehr Informationen\nInhalt entsperren\nErforderlichen Service akzeptieren und Inhalte entsperren\nSie sehen gerade einen Platzhalterinhalt von\nGoogle Maps\n. Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.\nMehr Informationen\nInhalt entsperren\nErforderlichen Service akzeptieren und Inhalte entsperren\nSie sehen gerade einen Platzhalterinhalt von\nGoogle Maps\n. Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.\nMehr Informationen\nInhalt entsperren\nErforderlichen Service akzeptieren und Inhalte entsperren",
-  "error": null,
-  "errors": 0
+  "error": "The read operation timed out",
+  "errors": 1
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {
   "name": "Fisch-Bäda",
@@ -305,6 +305,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 205
+  "errors": 206
  }
 }

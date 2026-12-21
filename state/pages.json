@@ -171,8 +171,8 @@
   "name": "Kaffeehaferl Schiebl",
   "hash": "c889324c5f98d9c064d3e36792415697250e600ec5d768a5da9fd71cfbb7d126",
   "text": "Schiebl's Cafébetriebe | Seit 1976\nStart\nUnsere Betriebe\nKontakt\nImpressum\nDatenschutz\nSchiebl’s\nCafébetriebe\nStart\nUnsere Betriebe\nKontakt\nImpressum\nDatenschutz\nHerzlich willkommen\nbei Schiebl’s Cafébetrieben!\nSeit 1976 ist unser traditionsbewußtes Familienunternehmen auf dem Münchner Oktoberfest, der Auer Dult, dem Münchner Christkindlmarkt und auf vielen anderen Stadtfesten und -veranstaltungen in Südbayern präsent.\nWir stehen für\nHöchste Sicherheitsstandards\nPünktlichen Auf- und Abbau unserer Geschäfte\nZuverlässigen, eigenen Familien-Betrieb\nKompetente, erfahrene Ansprechpartner\nDabei arbeiten wir wir nur mit ausgesuchten Lieferanten zusammen, die ein hohes Qualitätsniveau gewährleisten können. Unsere Kunden schätzen, dass wir viele Speisen noch selbst und in echter Handarbeit herstellen. Dabei arbeiten wir nachhaltig und umweltbewußt.\n© 2026 Schiebl's Cafébetriebe | Alle Rechte vorbehalten\nImmer aktiv\nDie technische Speicherung oder der Zugang ist unbedingt erforderlich für den rechtmäßigen Zweck, die Nutzung eines bestimmten Dienstes zu ermöglichen, der vom Teilnehmer oder Nutzer ausdrücklich gewünscht wird, oder für den alleinigen Zweck, die Übertragung einer Nachricht über ein elektronisches Kommunikationsnetz durchzuführen.\nDie technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.\nStatistiken\nStatistiken\nDie technische Speicherung oder der Zugriff, der ausschließlich zu statistischen Zwecken erfolgt.\nDie technische Speicherung oder der Zugriff, der ausschließlich zu anonymen statistischen Zwecken verwendet wird. Ohne eine Vorladung, die freiwillige Zustimmung deines Internetdienstanbieters oder zusätzliche Aufzeichnungen von Dritten können die zu diesem Zweck gespeicherten oder abgerufenen Informationen allein in der Regel nicht dazu verwendet werden, dich zu identifizieren.\nMarketing\nMarketing\nDie technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.\nOptionen verwalten\nDrittanbieter verwalten\nAnbieter verwalten\nLese mehr über diese Zwecke\nAblehnen\nEinstellungen anzeigen\nEinstellungen speichern\nEinstellungen anzeigen\n{title}\n{title}\n{title}\nZustimmung verwalten",
-  "error": "HTTP Error 502: Proxy Error",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "http://kalbsbraterei.de": {
   "name": "Kalbsbraterei",
@@ -305,6 +305,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 165
+  "errors": 166
  }
 }

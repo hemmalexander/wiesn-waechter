@@ -2583,8 +2583,8 @@
    "fd99c689d7ad",
    "ff60ef769dc9"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+  "errors": 1
  },
  "https://haxnbraterei.de/": {
   "name": "Haxnbraterei",
@@ -3943,6 +3943,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 265
+  "errors": 266
  }
 }

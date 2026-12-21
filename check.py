@@ -82,57 +82,96 @@ def send_mail(subject, body):
     print(subject + "\n" + body)
 
 
+# Nur Zeilen, die mit Reservierungen zu tun haben, zählen. Shop-Angebote, Bilder usw. werden ignoriert.
+RELEVANT = re.compile(r"(reserv|buch|tisch|platz|plätze|kontingent|anfrage|portal|2027|wiesn|oktoberfest|termin|"
+                      r"öffn|geöffnet|freigeschaltet|verfügbar|storn|schicht|mittag|abend|stammg|warteliste|"
+                      r"januar|februar|märz|april|mai|juni|frühjahr|\d{1,2}\.\d{1,2}\.)", re.I)
+# Reine Auswahllisten-Einträge (z. B. Tage im Buchungsportal) gelten als Zeichen für "buchbar", nicht als Termin-Ankündigung
+WEEKDAY_OPTION = re.compile(r"^(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag), \d{1,2}\.\d{1,2}\.\d{4}$", re.I)
+KIND_TEXT = {
+    "OFFEN": ("🍺", "Jetzt buchbar", "Auf der Seite kann man offenbar reservieren oder anfragen. Schnell selbst nachsehen!"),
+    "SPONTAN": ("🎟️", "Restplätze / spontane Tische", "Es tauchen Hinweise auf freie oder zurückgegebene Tische auf."),
+    "DATUM": ("📅", "Termin angekündigt", "Das Zelt nennt einen Zeitpunkt, ab dem man reservieren kann."),
+    "ÄNDERUNG": ("ℹ️", "Neue Infos zur Reservierung", "Der Text zur Reservierung hat sich geändert."),
+}
+
+
+def line_id(l):
+    return hashlib.sha1(l.lower().encode()).hexdigest()[:12]
+
+
 def main():
     if os.environ.get("TESTMAIL") == "true":
         send_mail("Wiesn-Wächter: Testmail", "Wenn du das liest, kommen Wächter-Meldungen direkt bei dir an.")
         return
     only = sys.argv[1] if len(sys.argv) > 1 else None  # "gross" oder "klein"
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
-    first_run = not state
     changes = []
-    for line in (ROOT / "zelte.tsv").read_text().splitlines():
-        if not line.strip():
+    for row in (ROOT / "zelte.tsv").read_text().splitlines():
+        if not row.strip():
             continue
-        group, name, url = line.split("\t")
+        group, name, url = row.split("\t")
         if only and group != only:
             continue
-        old = state.get(url)
+        old = state.get(url) or {}
         try:
             text = fetch_text(url)
-        except Exception as e:  # Seite down: merken, aber nicht als Änderung melden
+        except Exception as e:  # Seite down: merken, aber nicht melden
             print(f"FEHLER {name}: {e}")
-            if old:
-                old["error"] = str(e)[:200]
-                old["errors"] = old.get("errors", 0) + 1
-            else:
-                state[url] = {"name": name, "hash": "", "text": "", "error": str(e)[:200], "errors": 1}
+            old.update(name=name, error=str(e)[:200], errors=old.get("errors", 0) + 1)
+            old.setdefault("hash", ""); old.setdefault("text", "")
+            state[url] = old
             continue
-        h = hashlib.sha256(text.encode()).hexdigest()
-        if old and not old["hash"]:  # Seite war bisher nie erreichbar, jetzt schon
-            changes.append(("OFFEN" if KEYWORDS.search(text) else "ÄNDERUNG", name, url, ["Seite ist jetzt erreichbar:"] + text.splitlines()[:40]))
-        elif old and old["hash"] != h:
-            diff = [d for d in difflib.unified_diff(old["text"].splitlines(), text.splitlines(), lineterm="", n=0)
-                    if d[:1] in "+-" and not d.startswith(("+++", "---"))]
-            kind = classify([d for d in diff if d.startswith("+")])
-            changes.append((kind, name, url, diff[:40]))
-        state[url] = {"name": name, "hash": h, "text": text, "error": None, "errors": 0}
+        lines = text.splitlines()
+        seen = set(old.get("seen") or [])
+        if not seen:
+            # Erstes Mal mit dieser Version: alles Bisherige gilt als bekannt, keine Meldung
+            seen = {line_id(l) for l in (old.get("text") or "").splitlines() + lines}
+        else:
+            # Nur Zeilen melden, die auf dieser Seite noch NIE da waren und mit Reservierung zu tun haben.
+            # So lösen wechselnde Inhalte (Shop, Slider, hin- und herspringende Portale) keinen Alarm aus.
+            new = []
+            for k, l in enumerate(lines):
+                if line_id(l) in seen or not RELEVANT.search(l):
+                    continue
+                prev = lines[k - 1] if k and line_id(lines[k - 1]) in seen and len(lines[k - 1]) < 120 else None
+                new.append((prev, l))
+            if new:
+                plain = [l for _, l in new]
+                ctx = [f"{p} {l}" if p else l for p, l in new]
+                if sum(bool(WEEKDAY_OPTION.match(l)) for l in plain) >= 2:
+                    kind = "OFFEN"
+                else:
+                    kind = classify(ctx)
+                changes.append((kind, name, url, new))
+            seen |= {line_id(l) for l in lines}
+        state[url] = {"name": name, "hash": hashlib.sha256(text.encode()).hexdigest(), "text": text,
+                      "seen": sorted(seen)[-5000:], "error": None, "errors": 0}
         print(f"ok {name}")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
-    if first_run:
-        hot = [f"{v['name']}: {u}" for u, v in state.items() if KEYWORDS.search(v["text"])]
-        send_mail("Wiesn-Wächter läuft – Seiten mit Hinweis auf 2027/offen",
-                  "Diese Seiten erwähnen schon 2027 oder Verfügbarkeit:\n" + "\n".join(hot))
-        return
     if not changes:
         return
     rank = {"OFFEN": 0, "SPONTAN": 1, "DATUM": 2, "ÄNDERUNG": 3}
-    label = {"OFFEN": "🍺 BUCHBAR", "SPONTAN": "🎟️ Restplätze/spontan", "DATUM": "📅 Termin angekündigt", "ÄNDERUNG": "Änderung"}
     changes.sort(key=lambda c: rank[c[0]])
-    top = changes[0][0]
-    subject = (f"{label[top]}: " + ", ".join(c[1] for c in changes if c[0] == top))[:150]
-    body = "\n\n".join(f"[{label[kind]}] {name}\n{url}\n" + "\n".join(diff) for kind, name, url, diff in changes)
-    send_mail(subject, body)
+    kind0, name0, _, new0 = changes[0]
+    emoji, title, _ = KIND_TEXT[kind0]
+    first = (new0[0][0] + " " if new0[0][0] else "") + new0[0][1]
+    more = f" (+{len(changes) - 1} weitere)" if len(changes) > 1 else ""
+    subject = f"{emoji} Wiesn: {name0} – {title}{more}"
+    parts = []
+    for kind, name, url, new in changes:
+        e, t, expl = KIND_TEXT[kind]
+        shown = new[:12]
+        body_lines = [f"{e} {name}: {t}", expl, "", "Neu auf der Seite:"]
+        for prev, l in shown:
+            body_lines.append(f"  • {prev + ' → ' if prev else ''}{l}")
+        if len(new) > len(shown):
+            body_lines.append(f"  … und {len(new) - len(shown)} weitere neue Zeilen")
+        body_lines += ["", f"Zur Seite: {url}"]
+        parts.append("\n".join(body_lines))
+    body = ("\n\n" + "─" * 30 + "\n\n").join(parts) + "\n\n—\nWiesn-Wächter · prüft alle 5 Minuten · Verlauf: https://github.com/hemmalexander/wiesn-waechter/issues"
+    send_mail(subject[:150], body)
 
 
 if __name__ == "__main__":

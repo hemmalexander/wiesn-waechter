@@ -98,8 +98,8 @@
    "f3b97f980d5f",
    "fb550beb5675"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 2
+  "error": null,
+  "errors": 0
  },
  "http://www.oktoberfestzelt-tradition.de/festzelt-tradition-reservieren.html": {
   "name": "Festzelt Tradition",
@@ -2099,8 +2099,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.braeurosl.de/reservieren": {
   "name": "Pschorr-Bräurosl",
@@ -2458,8 +2458,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -3224,8 +3224,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -3923,8 +3923,8 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 541
+  "errors": 542
  }
 }

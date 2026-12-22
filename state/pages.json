@@ -2912,8 +2912,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": "<urlopen error [Errno 111] Connection refused>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://schiebls-cafebetriebe.de/": {
   "name": "Kaffeehaferl Schiebl",
@@ -3943,6 +3943,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 347
+  "errors": 348
  }
 }

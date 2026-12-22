@@ -206,8 +206,8 @@
    "fc984cc00e31",
    "ffdece511eda"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.fischer-vroni.de/reservation": {
   "name": "Fischer-Vroni",
@@ -2458,8 +2458,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": "timed out",
-  "errors": 1
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 2
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -3750,8 +3750,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3815,8 +3815,8 @@
    "f3b97f980d5f",
    "f5570ca3cc31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.loewenbraeuzelt.de/reservierung": {
   "name": "Löwenbräu (Buchungsportal)",
@@ -3843,8 +3843,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.weinzelt.com/reservierung/": {
   "name": "Kufflers Weinzelt",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 518
+  "errors": 519
  }
 }

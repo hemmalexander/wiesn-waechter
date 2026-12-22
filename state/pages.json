@@ -206,8 +206,8 @@
    "fc984cc00e31",
    "ffdece511eda"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.fischer-vroni.de/reservation": {
   "name": "Fischer-Vroni",
@@ -2458,8 +2458,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "timed out",
+  "errors": 1
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -2965,8 +2965,8 @@
    "fbbb118f529e",
    "fdf8139ea59f"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.heinz-huehnerbraterei.de/oktoberfest/reservierung/": {
   "name": "Heinz Wurst- und Hühnerbraterei",
@@ -3923,8 +3923,8 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 517
+  "errors": 518
  }
 }

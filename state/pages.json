@@ -1836,8 +1836,8 @@
    "fa8b0821f6dd",
    "fb061f41b127"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.ochsenbraterei.de/reservierung/": {
   "name": "Ochsenbraterei",
@@ -2671,8 +2671,8 @@
    "e9dd9602cbe7",
    "f36e59a68310"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.ables-goldener-hahn.de/": {
   "name": "Goldener Hahn",
@@ -3652,8 +3652,8 @@
    "ee887314f48b",
    "f410e0466ae4"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.zur-bratwurst.de/": {
   "name": "Zur Bratwurst",
@@ -3750,8 +3750,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3923,8 +3923,8 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -4021,8 +4021,8 @@
    "f7e5b2fee068",
    "fbf8bdea65cf"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://wiesnzelt.de/": {
   "name": "Feisinger's Kas- und Weinstubn",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 515
+  "errors": 516
  }
 }

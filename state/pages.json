@@ -1758,8 +1758,8 @@
    "f4265aa1f3c6",
    "f46c7cdb6a2a"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -2078,8 +2078,8 @@
    "fef7e325642d",
    "ff32faf8a448"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.paulanerfestzelt.de/": {
   "name": "Paulaner Festzelt",
@@ -2276,8 +2276,8 @@
    "fd40e3589bbb",
    "ffbaf58f1231"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.schuetzenlisl.de/reservierung": {
   "name": "Schützenlisl",
@@ -2458,8 +2458,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": "timed out",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -3496,8 +3496,8 @@
    "ea4c59929bf9",
    "ed18de0944f7"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3652,8 +3652,8 @@
    "ee887314f48b",
    "f410e0466ae4"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.zur-bratwurst.de/": {
   "name": "Zur Bratwurst",
@@ -3750,8 +3750,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 3
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 3
+  "error": null,
+  "errors": 0
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 521
+  "errors": 522
  }
 }

@@ -2275,8 +2275,8 @@
    "fd40e3589bbb",
    "ffbaf58f1231"
   ],
-  "error": "HTTP Error 503: Service Unavailable",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.schuetzenlisl.de/reservierung": {
   "name": "Schützenlisl",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 449
+  "errors": 450
  }
 }

@@ -3082,8 +3082,8 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "The read operation timed out",
+  "errors": 1
  },
  "https://www.poschners.de/": {
   "name": "Poschner Hühner- und Entenbraterei",
@@ -3943,6 +3943,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 342
+  "errors": 343
  }
 }

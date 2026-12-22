@@ -2077,8 +2077,8 @@
    "fef7e325642d",
    "ff32faf8a448"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.paulanerfestzelt.de/": {
   "name": "Paulaner Festzelt",
@@ -2192,8 +2192,8 @@
    "fcbdc4c271c8",
    "fd40e3589bbb"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://festhalle-schottenhamel.de/de/reservierung/reservierung": {
   "name": "Schottenhamel-Festhalle",
@@ -2570,8 +2570,8 @@
    "fde07f39a2c8",
    "fefc218347c5"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://cafe-theres.de/reservieren/": {
   "name": "Café Theres",
@@ -2617,8 +2617,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "The read operation timed out",
+  "errors": 1
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {
   "name": "Fisch-Bäda",
@@ -3922,8 +3922,8 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 493
+  "errors": 494
  }
 }

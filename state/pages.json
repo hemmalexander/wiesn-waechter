@@ -2193,8 +2193,8 @@
    "fcbdc4c271c8",
    "fd40e3589bbb"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://festhalle-schottenhamel.de/de/reservierung/reservierung": {
   "name": "Schottenhamel-Festhalle",
@@ -2671,8 +2671,8 @@
    "e9dd9602cbe7",
    "f36e59a68310"
   ],
-  "error": "<urlopen error [Errno 104] Connection reset by peer>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.ables-goldener-hahn.de/": {
   "name": "Goldener Hahn",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 548
+  "errors": 549
  }
 }

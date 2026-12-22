@@ -1713,8 +1713,8 @@
    "fce3d8aece49",
    "fff7c4808c96"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.loewenbraeuzelt.de/reservierungen/": {
   "name": "Löwenbräu-Festzelt",
@@ -3750,8 +3750,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3923,8 +3923,8 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 514
+  "errors": 515
  }
 }

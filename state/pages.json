@@ -98,8 +98,8 @@
    "f3b97f980d5f",
    "fb550beb5675"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "http://www.oktoberfestzelt-tradition.de/festzelt-tradition-reservieren.html": {
   "name": "Festzelt Tradition",
@@ -3294,8 +3294,8 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.poschners.de/": {
   "name": "Poschner Hühner- und Entenbraterei",
@@ -3814,8 +3814,8 @@
    "f3b97f980d5f",
    "f5570ca3cc31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.loewenbraeuzelt.de/reservierung": {
   "name": "Löwenbräu (Buchungsportal)",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 496
+  "errors": 497
  }
 }

@@ -2078,8 +2078,8 @@
    "fef7e325642d",
    "ff32faf8a448"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.paulanerfestzelt.de/": {
   "name": "Paulaner Festzelt",
@@ -2458,8 +2458,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "timed out",
+  "errors": 1
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -3496,8 +3496,8 @@
    "ea4c59929bf9",
    "ed18de0944f7"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4021,8 +4021,8 @@
    "f7e5b2fee068",
    "fbf8bdea65cf"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://wiesnzelt.de/": {
   "name": "Feisinger's Kas- und Weinstubn",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 522
+  "errors": 523
  }
 }

@@ -2077,8 +2077,8 @@
    "fef7e325642d",
    "ff32faf8a448"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.paulanerfestzelt.de/": {
   "name": "Paulaner Festzelt",
@@ -3495,8 +3495,8 @@
    "ea4c59929bf9",
    "ed18de0944f7"
   ],
-  "error": "timed out",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3842,8 +3842,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.weinzelt.com/reservierung/": {
   "name": "Kufflers Weinzelt",
@@ -4147,14 +4147,14 @@
    "ddb63b91999a",
    "fc1d8b6a4c3e"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.oktoberfest-booking.com/de": {
   "name": "Wiederverkaufsportal der Wirte",
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 505
+  "errors": 506
  }
 }

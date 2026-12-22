@@ -3124,8 +3124,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://schiebls-cafebetriebe.de/": {
   "name": "Kaffeehaferl Schiebl",
@@ -3462,8 +3462,8 @@
    "f7149ed2dfc9",
    "fc2fd8188523"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "http://www.wiesn-guglhupf.de/reservierung/": {
   "name": "Wiesn Guglhupf",
@@ -3713,8 +3713,8 @@
    "fcc6258c2bc8",
    "fea095ef1a16"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.festhalle-schottenhamel.de/neue-reservierung": {
   "name": "Schottenhamel (Buchungsportal)",
@@ -3749,8 +3749,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3790,8 +3790,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.ochsenbraterei.de/": {
   "name": "Ochsenbraterei (Buchungsportal)",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 501
+  "errors": 502
  }
 }

@@ -1147,8 +1147,8 @@
    "ff6aa5796fab",
    "ffbaa22c0863"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.hb-festzelt.de/reservierungen.html": {
   "name": "Hofbräu-Festzelt",
@@ -3224,8 +3224,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": null,
-  "errors": 0
+  "error": "timed out",
+  "errors": 1
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 532
+  "errors": 533
  }
 }

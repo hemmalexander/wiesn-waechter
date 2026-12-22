@@ -206,8 +206,8 @@
    "fc984cc00e31",
    "ffdece511eda"
   ],
-  "error": null,
-  "errors": 0
+  "error": "timed out",
+  "errors": 1
  },
  "https://reservierung.fischer-vroni.de/reservation": {
   "name": "Fischer-Vroni",
@@ -2099,8 +2099,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.braeurosl.de/reservieren": {
   "name": "Pschorr-Bräurosl",
@@ -2193,8 +2193,8 @@
    "fcbdc4c271c8",
    "fd40e3589bbb"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://festhalle-schottenhamel.de/de/reservierung/reservierung": {
   "name": "Schottenhamel-Festhalle",
@@ -3048,8 +3048,8 @@
    "fab9a2d45671",
    "febad6691622"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://ammer-wiesn.de/reservierung/": {
   "name": "Ammer Hühner- und Entenbraterei",
@@ -3125,8 +3125,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://schiebls-cafebetriebe.de/": {
   "name": "Kaffeehaferl Schiebl",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 549
+  "errors": 550
  }
 }

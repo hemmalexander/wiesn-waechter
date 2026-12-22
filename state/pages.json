@@ -2078,8 +2078,8 @@
    "fef7e325642d",
    "ff32faf8a448"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.paulanerfestzelt.de/": {
   "name": "Paulaner Festzelt",
@@ -2193,8 +2193,8 @@
    "fcbdc4c271c8",
    "fd40e3589bbb"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 2
+  "error": null,
+  "errors": 0
  },
  "https://festhalle-schottenhamel.de/de/reservierung/reservierung": {
   "name": "Schottenhamel-Festhalle",
@@ -3496,8 +3496,8 @@
    "ea4c59929bf9",
    "ed18de0944f7"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 544
+  "errors": 545
  }
 }

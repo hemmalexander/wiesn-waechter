@@ -4020,8 +4020,8 @@
    "f7e5b2fee068",
    "fbf8bdea65cf"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://wiesnzelt.de/": {
   "name": "Feisinger's Kas- und Weinstubn",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 498
+  "errors": 499
  }
 }

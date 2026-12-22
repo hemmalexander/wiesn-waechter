@@ -1753,8 +1753,8 @@
    "f4265aa1f3c6",
    "f46c7cdb6a2a"
   ],
-  "error": "HTTP Error 503: Service Unavailable",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -4151,6 +4151,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 380
+  "errors": 381
  }
 }

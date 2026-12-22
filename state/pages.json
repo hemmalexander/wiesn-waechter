@@ -98,8 +98,8 @@
    "f3b97f980d5f",
    "fb550beb5675"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "http://www.oktoberfestzelt-tradition.de/festzelt-tradition-reservieren.html": {
   "name": "Festzelt Tradition",
@@ -3608,8 +3608,8 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",
@@ -3750,8 +3750,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3843,8 +3843,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.weinzelt.com/reservierung/": {
   "name": "Kufflers Weinzelt",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 539
+  "errors": 540
  }
 }

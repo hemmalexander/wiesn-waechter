@@ -1835,8 +1835,8 @@
    "fa8b0821f6dd",
    "fb061f41b127"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.ochsenbraterei.de/reservierung/": {
   "name": "Ochsenbraterei",
@@ -2275,8 +2275,8 @@
    "fd40e3589bbb",
    "ffbaf58f1231"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.schuetzenlisl.de/reservierung": {
   "name": "Schützenlisl",
@@ -3607,8 +3607,8 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",
@@ -4154,7 +4154,7 @@
   "name": "Wiederverkaufsportal der Wirte",
   "hash": "",
   "text": "",
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 512
+  "error": "HTTP Error 403: Forbidden",
+  "errors": 513
  }
 }

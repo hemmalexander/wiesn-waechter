@@ -2276,8 +2276,8 @@
    "fd40e3589bbb",
    "ffbaf58f1231"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.schuetzenlisl.de/reservierung": {
   "name": "Schützenlisl",
@@ -3224,8 +3224,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": "timed out",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -3608,8 +3608,8 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",
@@ -3750,8 +3750,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3843,8 +3843,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.weinzelt.com/reservierung/": {
   "name": "Kufflers Weinzelt",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 538
+  "errors": 539
  }
 }

@@ -226,8 +226,8 @@
    "e83249bd3ba7",
    "f9317ce64d77"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://hacker-festzelt.de/reservierung/": {
   "name": "Hacker-Festzelt",
@@ -2194,7 +2194,7 @@
    "fd40e3589bbb"
   ],
   "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "errors": 2
  },
  "https://festhalle-schottenhamel.de/de/reservierung/reservierung": {
   "name": "Schottenhamel-Festhalle",
@@ -3496,8 +3496,8 @@
    "ea4c59929bf9",
    "ed18de0944f7"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3815,8 +3815,8 @@
    "f3b97f980d5f",
    "f5570ca3cc31"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://reservierung.loewenbraeuzelt.de/reservierung": {
   "name": "Löwenbräu (Buchungsportal)",
@@ -3923,8 +3923,8 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 543
+  "errors": 544
  }
 }

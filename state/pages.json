@@ -1757,8 +1757,8 @@
    "f4265aa1f3c6",
    "f46c7cdb6a2a"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -2457,8 +2457,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -3124,8 +3124,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://schiebls-cafebetriebe.de/": {
   "name": "Kaffeehaferl Schiebl",
@@ -3294,8 +3294,8 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.poschners.de/": {
   "name": "Poschner Hühner- und Entenbraterei",
@@ -3790,8 +3790,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.ochsenbraterei.de/": {
   "name": "Ochsenbraterei (Buchungsportal)",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 508
+  "errors": 509
  }
 }

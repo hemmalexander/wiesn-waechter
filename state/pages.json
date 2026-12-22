@@ -1757,8 +1757,8 @@
    "f4265aa1f3c6",
    "f46c7cdb6a2a"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -3967,8 +3967,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4147,14 +4147,14 @@
    "ddb63b91999a",
    "fc1d8b6a4c3e"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.oktoberfest-booking.com/de": {
   "name": "Wiederverkaufsportal der Wirte",
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 506
+  "errors": 507
  }
 }

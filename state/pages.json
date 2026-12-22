@@ -2570,8 +2570,8 @@
    "fde07f39a2c8",
    "fefc218347c5"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://cafe-theres.de/reservieren/": {
   "name": "Café Theres",
@@ -3223,8 +3223,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": "timed out",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 495
+  "errors": 496
  }
 }

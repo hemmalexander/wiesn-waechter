@@ -2275,8 +2275,8 @@
    "fd40e3589bbb",
    "ffbaf58f1231"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.schuetzenlisl.de/reservierung": {
   "name": "Schützenlisl",
@@ -2670,8 +2670,8 @@
    "e9dd9602cbe7",
    "f36e59a68310"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.ables-goldener-hahn.de/": {
   "name": "Goldener Hahn",
@@ -2866,8 +2866,8 @@
    "ed18de0944f7",
    "f31e307f62c6"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.heimer-entenbraterei.de/": {
   "name": "Heimer Enten- und Hühnerbraterei",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 491
+  "errors": 492
  }
 }

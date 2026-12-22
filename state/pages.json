@@ -2671,8 +2671,8 @@
    "e9dd9602cbe7",
    "f36e59a68310"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error [Errno 104] Connection reset by peer>",
+  "errors": 1
  },
  "https://www.ables-goldener-hahn.de/": {
   "name": "Goldener Hahn",
@@ -3463,8 +3463,8 @@
    "f7149ed2dfc9",
    "fc2fd8188523"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "http://www.wiesn-guglhupf.de/reservierung/": {
   "name": "Wiesn Guglhupf",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 547
+  "errors": 548
  }
 }

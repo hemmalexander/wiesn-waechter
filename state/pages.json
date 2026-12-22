@@ -40,8 +40,8 @@
    "fd40e3589bbb",
    "ff5c3984720e"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.festhalle-augustiner.com/reservierung/": {
   "name": "Augustiner-Festhalle",
@@ -3169,8 +3169,8 @@
    "ef51ef988ea6",
    "fd2a5918e608"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "http://kalbsbraterei.de": {
   "name": "Kalbsbraterei",
@@ -3496,8 +3496,8 @@
    "ea4c59929bf9",
    "ed18de0944f7"
   ],
-  "error": null,
-  "errors": 0
+  "error": "timed out",
+  "errors": 1
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3968,8 +3968,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4156,6 +4156,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 527
+  "errors": 528
  }
 }

@@ -1712,8 +1712,8 @@
    "fce3d8aece49",
    "fff7c4808c96"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.loewenbraeuzelt.de/reservierungen/": {
   "name": "Löwenbräu-Festzelt",
@@ -3294,8 +3294,8 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://www.poschners.de/": {
   "name": "Poschner Hühner- und Entenbraterei",
@@ -3607,8 +3607,8 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 510
+  "errors": 511
  }
 }

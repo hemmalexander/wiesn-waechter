@@ -98,8 +98,8 @@
    "f3b97f980d5f",
    "fb550beb5675"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "http://www.oktoberfestzelt-tradition.de/festzelt-tradition-reservieren.html": {
   "name": "Festzelt Tradition",
@@ -2098,8 +2098,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.braeurosl.de/reservieren": {
   "name": "Pschorr-Bräurosl",
@@ -3462,8 +3462,8 @@
    "f7149ed2dfc9",
    "fc2fd8188523"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "http://www.wiesn-guglhupf.de/reservierung/": {
   "name": "Wiesn Guglhupf",
@@ -3749,8 +3749,8 @@
    "f3b97f980d5f",
    "f73cdc94e2ed"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3790,8 +3790,8 @@
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1
  },
  "https://reservierung.ochsenbraterei.de/": {
   "name": "Ochsenbraterei (Buchungsportal)",
@@ -4095,8 +4095,8 @@
    "fb20132f0772",
    "fe1389b2771d"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1
+  "error": null,
+  "errors": 0
  },
  "https://www.gloeckle-wirt.de/platzreservierung-oktoberfest-gloeckle-wirt": {
   "name": "Glöckle Wirt",
@@ -4155,6 +4155,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 500
+  "errors": 501
  }
 }

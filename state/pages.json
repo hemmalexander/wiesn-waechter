@@ -2626,8 +2626,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error [Errno 111] Connection refused>",
+  "errors": 1
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {
   "name": "Fisch-Bäda",
@@ -4168,6 +4168,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 884
+  "errors": 885
  }
 }

@@ -3127,8 +3127,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0
+  "error": "<urlopen error timed out>",
+  "errors": 1
  },
  "https://schiebls-cafebetriebe.de/": {
   "name": "Kaffeehaferl Schiebl",
@@ -4158,6 +4158,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 664
+  "errors": 665
  }
 }

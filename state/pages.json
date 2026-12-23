@@ -1767,7 +1767,7 @@
    "f46c7cdb6a2a"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 33
+  "errors": 34
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -1845,7 +1845,7 @@
    "fb061f41b127"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 33
+  "errors": 34
  },
  "https://www.ochsenbraterei.de/reservierung/": {
   "name": "Ochsenbraterei",
@@ -3233,7 +3233,7 @@
    "ee2ab6b09280"
   ],
   "error": "<urlopen error timed out>",
-  "errors": 33
+  "errors": 34
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -4109,7 +4109,7 @@
    "fe1389b2771d"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 33
+  "errors": 34
  },
  "https://www.gloeckle-wirt.de/platzreservierung-oktoberfest-gloeckle-wirt": {
   "name": "Glöckle Wirt",
@@ -4168,6 +4168,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 840
+  "errors": 841
  }
 }

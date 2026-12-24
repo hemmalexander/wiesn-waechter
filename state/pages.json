@@ -3060,7 +3060,7 @@
    "febad6691622"
   ],
   "error": "<urlopen error timed out>",
-  "errors": 9
+  "errors": 10
  },
  "https://ammer-wiesn.de/reservierung/": {
   "name": "Ammer Hühner- und Entenbraterei",
@@ -4171,6 +4171,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 985
+  "errors": 986
  }
 }

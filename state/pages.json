@@ -41,7 +41,8 @@
    "ff5c3984720e"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.festhalle-augustiner.com/reservierung/": {
   "name": "Augustiner-Festhalle",
@@ -79,7 +80,8 @@
    "fbfe172d84ce"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.boandlkramerei.bayern/": {
   "name": "Boandlkramerei",
@@ -99,7 +101,8 @@
    "fb550beb5675"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "http://www.oktoberfestzelt-tradition.de/festzelt-tradition-reservieren.html": {
   "name": "Festzelt Tradition",
@@ -209,7 +212,8 @@
    "ffdece511eda"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.fischer-vroni.de/reservation": {
   "name": "Fischer-Vroni",
@@ -229,7 +233,8 @@
    "f9317ce64d77"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://hacker-festzelt.de/reservierung/": {
   "name": "Hacker-Festzelt",
@@ -1160,7 +1165,8 @@
    "ffbaa22c0863"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.hb-festzelt.de/reservierungen.html": {
   "name": "Hofbräu-Festzelt",
@@ -1206,7 +1212,8 @@
    "fc78a3046949"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.feinkost-kaefer.de/wiesn-schaenke": {
   "name": "Käfer Wies'n-Schänke",
@@ -1728,7 +1735,11 @@
    "fff7c4808c96"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "nachmittags"
+  ]
  },
  "https://www.loewenbraeuzelt.de/reservierungen/": {
   "name": "Löwenbräu-Festzelt",
@@ -1773,7 +1784,10 @@
    "f46c7cdb6a2a"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -1851,7 +1865,12 @@
    "fb061f41b127"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://www.ochsenbraterei.de/reservierung/": {
   "name": "Ochsenbraterei",
@@ -2093,7 +2112,11 @@
    "ff32faf8a448"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags"
+  ]
  },
  "https://reservierung.paulanerfestzelt.de/": {
   "name": "Paulaner Festzelt",
@@ -2114,7 +2137,8 @@
    "f3b97f980d5f"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.braeurosl.de/reservieren": {
   "name": "Pschorr-Bräurosl",
@@ -2208,7 +2232,10 @@
    "fd40e3589bbb"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "https://festhalle-schottenhamel.de/de/reservierung/reservierung": {
   "name": "Schottenhamel-Festhalle",
@@ -2291,7 +2318,12 @@
    "ffbaf58f1231"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://reservierung.schuetzenlisl.de/reservierung": {
   "name": "Schützenlisl",
@@ -2310,7 +2342,8 @@
    "f9317ce64d77"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "http://www.bodos.de/reservierungen/": {
   "name": "Bodo's Cafézelt",
@@ -2473,7 +2506,12 @@
    "fe1201fbc942"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://www.rischart.de/oktoberfest/rischart-s-cafe-kaiserschmarrn/": {
   "name": "Café Kaiserschmarrn",
@@ -2586,7 +2624,12 @@
    "fefc218347c5"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://cafe-theres.de/reservieren/": {
   "name": "Café Theres",
@@ -2633,7 +2676,8 @@
    "fe1201fbc942"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {
   "name": "Fisch-Bäda",
@@ -2686,7 +2730,8 @@
    "f36e59a68310"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.ables-goldener-hahn.de/": {
   "name": "Goldener Hahn",
@@ -2811,7 +2856,12 @@
    "ff60ef769dc9"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://haxnbraterei.de/": {
   "name": "Haxnbraterei",
@@ -2882,7 +2932,11 @@
    "f31e307f62c6"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags"
+  ]
  },
  "https://www.heimer-entenbraterei.de/": {
   "name": "Heimer Enten- und Hühnerbraterei",
@@ -2980,7 +3034,10 @@
    "fdf8139ea59f"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "https://www.heinz-huehnerbraterei.de/oktoberfest/reservierung/": {
   "name": "Heinz Wurst- und Hühnerbraterei",
@@ -3063,7 +3120,10 @@
    "febad6691622"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "https://ammer-wiesn.de/reservierung/": {
   "name": "Ammer Hühner- und Entenbraterei",
@@ -3140,7 +3200,8 @@
    "fe1201fbc942"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://schiebls-cafebetriebe.de/": {
   "name": "Kaffeehaferl Schiebl",
@@ -3184,7 +3245,8 @@
    "fd2a5918e608"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "http://kalbsbraterei.de": {
   "name": "Kalbsbraterei",
@@ -3239,7 +3301,10 @@
    "ee2ab6b09280"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -3310,7 +3375,8 @@
    "fe1201fbc942"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.poschners.de/": {
   "name": "Poschner Hühner- und Entenbraterei",
@@ -3400,7 +3466,11 @@
    "f606eac0bc0d"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags"
+  ]
  },
  "https://vinzenzmurr.de/metzger-stubn/": {
   "name": "Vinzenzmurr Metzgerstub'n",
@@ -3478,7 +3548,10 @@
    "fc2fd8188523"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "http://www.wiesn-guglhupf.de/reservierung/": {
   "name": "Wiesn Guglhupf",
@@ -3511,7 +3584,11 @@
    "ed18de0944f7"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags"
+  ]
  },
  "https://wildstuben.de/reservierung/": {
   "name": "Wildstuben",
@@ -3623,7 +3700,10 @@
    "ff7bed331624"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends"
+  ]
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",
@@ -3667,7 +3747,11 @@
    "f410e0466ae4"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags"
+  ]
  },
  "https://www.zur-bratwurst.de/": {
   "name": "Zur Bratwurst",
@@ -3729,7 +3813,8 @@
    "fea095ef1a16"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.festhalle-schottenhamel.de/neue-reservierung": {
   "name": "Schottenhamel (Buchungsportal)",
@@ -3765,7 +3850,8 @@
    "f73cdc94e2ed"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.braeurosl.de/reservation/": {
   "name": "Bräurosl (Buchungsportal)",
@@ -3785,7 +3871,8 @@
    "e83249bd3ba7"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.hb-festzelt.de/": {
   "name": "Hofbräu (Buchungsportal)",
@@ -3806,7 +3893,8 @@
    "f3b97f980d5f"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.ochsenbraterei.de/": {
   "name": "Ochsenbraterei (Buchungsportal)",
@@ -3830,7 +3918,8 @@
    "f5570ca3cc31"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://reservierung.loewenbraeuzelt.de/reservierung": {
   "name": "Löwenbräu (Buchungsportal)",
@@ -3863,7 +3952,8 @@
    "f3b97f980d5f"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": []
  },
  "https://www.weinzelt.com/reservierung/": {
   "name": "Kufflers Weinzelt",
@@ -3943,7 +4033,12 @@
    "f42295e91823"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -3988,7 +4083,10 @@
    "fc984cc00e31"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "mittags"
+  ]
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",
@@ -4045,7 +4143,10 @@
    "fbf8bdea65cf"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends"
+  ]
  },
  "https://wiesnzelt.de/": {
   "name": "Feisinger's Kas- und Weinstubn",
@@ -4120,7 +4221,12 @@
    "fe1389b2771d"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags",
+   "nachmittags"
+  ]
  },
  "https://www.gloeckle-wirt.de/platzreservierung-oktoberfest-gloeckle-wirt": {
   "name": "Glöckle Wirt",
@@ -4172,13 +4278,17 @@
    "fc1d8b6a4c3e"
   ],
   "error": null,
-  "errors": 0
+  "errors": 0,
+  "shifts": [
+   "abends",
+   "mittags"
+  ]
  },
  "https://www.oktoberfest-booking.com/de": {
   "name": "Wiederverkaufsportal der Wirte",
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1158
+  "errors": 1159
  }
 }

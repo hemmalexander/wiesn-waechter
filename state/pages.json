@@ -3834,10 +3834,12 @@
  },
  "https://reservierung.loewenbraeuzelt.de/reservierung": {
   "name": "Löwenbräu (Buchungsportal)",
-  "hash": "21597a8d4258a3a3c194f3471483908e4280906a60b9cf3836eb9e5d2caea504",
-  "text": "Reservierung - Löwenbräu Festzelt\nStartseite\nMeine Buchungen\nStartseite\nMeine Buchungen\nLiebe Gäste,\nherzlich willkommen auf unserem Reservierungsportal.\nAb Mitte März 2027 können Sie hier Reservierungsanfragen für das Oktoberfest 2027 bei uns im Löwenbräu Festzelt stellen.\nDas diesjährige Oktoberfest findet vom\n18. September bis 3. Oktober 2027\nstatt.\nWir freuen uns auf eine gemeinsame Wiesn 2027.\nVeranstaltung\nWählen Sie eine Option\nOktoberfest 2026\nWeiter\nLöwenbräu Festzelt © 2026\nAGB\nDatenschutz\nImpressum\nPowered by",
+  "hash": "ab4bf5fbb44f52274083fb4b887ab4c9a8bfa8925a6fb961b91bd387bc3bc7a7",
+  "text": "Reservierung - Löwenbräu Festzelt\nStartseite\nMeine Buchungen\nStartseite\nMeine Buchungen\nLiebe Gäste,\nherzlich willkommen auf unserem Reservierungsportal.\nAb Mitte März 2027 können Sie hier Reservierungsanfragen für das Oktoberfest 2027 bei uns im Löwenbräu Festzelt stellen.\nDas diesjährige Oktoberfest findet vom\n18. September bis 3. Oktober 2027\nstatt.\nWir freuen uns auf eine gemeinsame Wiesn 2027.\nDatum\nWählen Sie eine Option\nMontag, 28.09.2026\nDienstag, 29.09.2026\nMittwoch, 30.09.2026\nDonnerstag, 01.10.2026\nWeiter\nLöwenbräu Festzelt © 2026\nAGB\nDatenschutz\nImpressum\nPowered by",
   "seen": [
    "03cdcf8f3869",
+   "18560cfd47ef",
+   "34117b8ea553",
    "35c1deab7f19",
    "3b1c2da176e4",
    "4fbe11a42469",
@@ -3850,10 +3852,13 @@
    "8af3a582eba1",
    "8b8fab9ad628",
    "97ac30f70788",
+   "985496cba7b1",
    "ab171a3a49c1",
    "acc2433dd42b",
    "af5350ff96df",
    "caae0a5db9ee",
+   "cf4153a83587",
+   "d0e5c8a453a4",
    "e0b68dcbcd91",
    "f3b97f980d5f"
   ],
@@ -4174,6 +4179,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1056
+  "errors": 1057
  }
 }

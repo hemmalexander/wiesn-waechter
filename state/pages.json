@@ -2632,8 +2632,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": "The read operation timed out",
-  "errors": 4
+  "error": null,
+  "errors": 0
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {
   "name": "Fisch-Bäda",
@@ -4174,6 +4174,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1050
+  "errors": 1051
  }
 }

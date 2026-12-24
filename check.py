@@ -92,8 +92,60 @@ KIND_TEXT = {
     "OFFEN": ("🍺", "Jetzt buchbar", "Auf der Seite kann man offenbar reservieren oder anfragen. Schnell selbst nachsehen!"),
     "SPONTAN": ("🎟️", "Restplätze / spontane Tische", "Es tauchen Hinweise auf freie oder zurückgegebene Tische auf."),
     "DATUM": ("📅", "Termin angekündigt", "Das Zelt nennt einen Zeitpunkt, ab dem man reservieren kann."),
+    "SCHICHT": ("🍺", "Neue Schicht freigegeben", "Zusätzlich zu bisher ist jetzt eine weitere Tageszeit erwähnt oder buchbar."),
     "ÄNDERUNG": ("ℹ️", "Neue Infos zur Reservierung", "Der Text zur Reservierung hat sich geändert."),
 }
+
+
+DATE_RX = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.(\d{4}|\d{2})\b")
+
+
+def only_past_dates(l):
+    """True, wenn die Zeile Daten enthält und alle davon schon vorbei sind (z. B. Reste der letzten Wiesn)."""
+    import datetime
+    found = DATE_RX.findall(l)
+    if not found:
+        return False
+    today = datetime.date.today()
+    for d, m, y in found:
+        y = int(y) + (2000 if len(y) == 2 else 0)
+        try:
+            if datetime.date(y, int(m), int(d)) >= today:
+                return False
+        except ValueError:
+            return False
+    return True
+
+
+SHIFT_WORDS = [("nachmittags", re.compile(r"nachmittag", re.I)),
+               ("mittags", re.compile(r"(?<!nach)mittag", re.I)),
+               ("abends", re.compile(r"abend", re.I))]
+TIME_RX = re.compile(r"(?<![\d.])([01]?\d|2[0-3])[:.]([0-5]\d)(?![\d.])")
+SHIFT_ORDER = ["mittags", "nachmittags", "abends"]
+
+
+def shifts_in(lines):
+    """Tageszeiten aus Wörtern (Mittag/Nachmittag/Abend) oder der Startzeit einer Zeile."""
+    out = set()
+    for l in lines:
+        if re.search(r"\b(kein|keine|nicht|ausgebucht)\b", l, re.I):
+            continue  # "keine Abendreservierungen" heißt gerade nicht abends
+        words = {name for name, rx in SHIFT_WORDS if rx.search(l)}
+        out |= words
+        t = TIME_RX.search(l)
+        if t and not words:
+            h = int(t.group(1))
+            if 10 <= h < 14:
+                out.add("mittags")
+            elif 14 <= h < 17:
+                out.add("nachmittags")
+            elif h >= 17:
+                out.add("abends")
+    return out
+
+
+def fmt_shifts(sh):
+    return " + ".join(x for x in SHIFT_ORDER if x in sh)
 
 
 def line_id(l):
@@ -132,9 +184,9 @@ def main():
             # So lösen wechselnde Inhalte (Shop, Slider, hin- und herspringende Portale) keinen Alarm aus.
             new = []
             for k, l in enumerate(lines):
-                if line_id(l) in seen or not RELEVANT.search(l):
+                if line_id(l) in seen or not RELEVANT.search(l) or only_past_dates(l):
                     continue
-                prev = lines[k - 1] if k and line_id(lines[k - 1]) in seen and len(lines[k - 1]) < 120 else None
+                prev = lines[k - 1] if k and line_id(lines[k - 1]) in seen and len(lines[k - 1]) < 120 and RELEVANT.search(lines[k - 1]) else None
                 new.append((prev, l))
             if new:
                 plain = [l for _, l in new]
@@ -143,27 +195,37 @@ def main():
                     kind = "OFFEN"
                 else:
                     kind = classify(ctx)
-                changes.append((kind, name, url, new))
+                page_shifts = shifts_in([l for l in lines if RELEVANT.search(l) and not only_past_dates(l)])
+                added = page_shifts - set(old.get("shifts", page_shifts))
+                if added and kind in ("ÄNDERUNG", "DATUM"):
+                    kind = "SCHICHT"
+                changes.append((kind, name, url, new, shifts_in(ctx) or page_shifts, added))
             seen |= {line_id(l) for l in lines}
         state[url] = {"name": name, "hash": hashlib.sha256(text.encode()).hexdigest(), "text": text,
-                      "seen": sorted(seen)[-5000:], "error": None, "errors": 0}
+                      "seen": sorted(seen)[-5000:], "error": None, "errors": 0,
+                      "shifts": sorted(shifts_in([l for l in lines if RELEVANT.search(l) and not only_past_dates(l)]))}
         print(f"ok {name}")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
     if not changes:
         return
-    rank = {"OFFEN": 0, "SPONTAN": 1, "DATUM": 2, "ÄNDERUNG": 3}
+    rank = {"OFFEN": 0, "SCHICHT": 1, "SPONTAN": 2, "DATUM": 3, "ÄNDERUNG": 4}
     changes.sort(key=lambda c: rank[c[0]])
-    kind0, name0, _, new0 = changes[0]
+    kind0, name0, _, new0, sh0, add0 = changes[0]
     emoji, title, _ = KIND_TEXT[kind0]
-    first = (new0[0][0] + " " if new0[0][0] else "") + new0[0][1]
+    if kind0 == "SCHICHT":
+        title = "jetzt auch " + fmt_shifts(add0)
     more = f" (+{len(changes) - 1} weitere)" if len(changes) > 1 else ""
-    subject = f"{emoji} Wiesn: {name0} – {title}{more}"
+    when = f" ({fmt_shifts(sh0)})" if sh0 and kind0 != "SCHICHT" else ""
+    subject = f"{emoji} Wiesn: {name0} – {title}{when}{more}"
     parts = []
-    for kind, name, url, new in changes:
+    for kind, name, url, new, sh, added in changes:
         e, t, expl = KIND_TEXT[kind]
+        if kind == "SCHICHT":
+            t = "jetzt auch " + fmt_shifts(added)
         shown = new[:12]
-        body_lines = [f"{e} {name}: {t}", expl, "", "Neu auf der Seite:"]
+        body_lines = [f"{e} {name}: {t}", expl,
+                      f"Tageszeit: {fmt_shifts(sh) if sh else 'nicht angegeben'}", "", "Neu auf der Seite:"]
         for prev, l in shown:
             body_lines.append(f"  • {prev + ' → ' if prev else ''}{l}")
         if len(new) > len(shown):

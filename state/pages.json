@@ -3702,8 +3702,8 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "The read operation timed out",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends"
   ]
@@ -4292,6 +4292,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1474
+  "errors": 1475
  }
 }

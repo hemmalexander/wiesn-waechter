@@ -4085,8 +4085,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "<urlopen error [Errno 101] Network is unreachable>",
+  "errors": 1,
   "shifts": [
    "mittags"
   ]
@@ -4292,6 +4292,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1484
+  "errors": 1485
  }
 }

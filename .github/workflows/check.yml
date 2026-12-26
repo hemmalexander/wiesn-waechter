@@ -55,7 +55,7 @@ jobs:
               for t in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
             fi
             rest=$(( 300 - ($(date +%s) - start) ))
-            [ "$i" -lt 64 ] && [ "$rest" -gt 0 ] && sleep "$rest"
+            if [ "$i" -lt 64 ] && [ "$rest" -gt 0 ]; then sleep "$rest"; fi
           done
       - name: Nächsten Lauf starten
         if: always()

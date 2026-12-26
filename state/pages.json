@@ -3203,8 +3203,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1,
   "shifts": []
  },
  "https://schiebls-cafebetriebe.de/": {
@@ -4293,6 +4293,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1611
+  "errors": 1612
  }
 }

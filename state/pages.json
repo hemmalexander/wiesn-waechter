@@ -2509,8 +2509,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": "[Errno 104] Connection reset by peer",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",

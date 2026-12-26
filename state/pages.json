@@ -3816,8 +3816,8 @@
    "fcc6258c2bc8",
    "fea095ef1a16"
   ],
-  "error": "[Errno 104] Connection reset by peer",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": []
  },
  "https://reservierung.festhalle-schottenhamel.de/neue-reservierung": {
@@ -4293,6 +4293,6 @@
   "hash": "",
   "text": "",
   "error": "HTTP Error 403: Forbidden",
-  "errors": 1627
+  "errors": 1628
  }
 }

@@ -2679,8 +2679,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "HTTP Error 500: Internal Server Error",
+  "errors": 1,
   "shifts": []
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {

@@ -2946,8 +2946,8 @@
    "ed18de0944f7",
    "f31e307f62c6"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "<urlopen error [Errno 111] Connection refused>",
+  "errors": 1,
   "shifts": [
    "abends",
    "mittags"

@@ -1792,8 +1792,8 @@
    "f4265aa1f3c6",
    "f46c7cdb6a2a"
   ],
-  "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 64,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "mittags"
   ]
@@ -1873,8 +1873,8 @@
    "fa8b0821f6dd",
    "fb061f41b127"
   ],
-  "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 64,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",
@@ -3309,8 +3309,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": "<urlopen error timed out>",
-  "errors": 64,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "mittags"
   ]
@@ -4229,8 +4229,8 @@
    "fb20132f0772",
    "fe1389b2771d"
   ],
-  "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 64,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",

@@ -2690,8 +2690,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "The read operation timed out",
+  "errors": 1,
   "shifts": []
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {
@@ -3259,8 +3259,8 @@
    "ef51ef988ea6",
    "fd2a5918e608"
   ],
-  "error": "<urlopen error [Errno 101] Network is unreachable>",
-  "errors": 9,
+  "error": "The read operation timed out",
+  "errors": 10,
   "shifts": []
  },
  "http://kalbsbraterei.de": {
@@ -3389,8 +3389,8 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 4,
+  "error": "The read operation timed out",
+  "errors": 5,
   "shifts": []
  },
  "https://www.poschners.de/": {
@@ -3562,8 +3562,8 @@
    "f7149ed2dfc9",
    "fc2fd8188523"
   ],
-  "error": "The read operation timed out",
-  "errors": 9,
+  "error": "<urlopen error [Errno 101] Network is unreachable>",
+  "errors": 10,
   "shifts": [
    "mittags"
   ]

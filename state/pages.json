@@ -3260,7 +3260,7 @@
    "fd2a5918e608"
   ],
   "error": "The read operation timed out",
-  "errors": 3,
+  "errors": 4,
   "shifts": []
  },
  "http://kalbsbraterei.de": {
@@ -3390,7 +3390,7 @@
    "fe1201fbc942"
   ],
   "error": "The read operation timed out",
-  "errors": 3,
+  "errors": 4,
   "shifts": []
  },
  "https://www.poschners.de/": {
@@ -3562,8 +3562,8 @@
    "f7149ed2dfc9",
    "fc2fd8188523"
   ],
-  "error": "<urlopen error [Errno 101] Network is unreachable>",
-  "errors": 3,
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 4,
   "shifts": [
    "mittags"
   ]

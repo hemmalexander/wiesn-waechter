@@ -4091,8 +4091,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": "The read operation timed out",
-  "errors": 1,
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 2,
   "shifts": [
    "mittags"
   ]

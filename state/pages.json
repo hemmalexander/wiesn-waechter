@@ -4091,8 +4091,8 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 2,
+  "error": "HTTP Error 404: Not Found",
+  "errors": 3,
   "shifts": [
    "mittags"
   ]

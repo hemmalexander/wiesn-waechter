@@ -212,7 +212,7 @@
    "ffdece511eda"
   ],
   "error": "<urlopen error timed out>",
-  "errors": 17,
+  "errors": 18,
   "shifts": []
  },
  "https://reservierung.fischer-vroni.de/reservation": {
@@ -1799,7 +1799,7 @@
    "f46c7cdb6a2a"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 17,
+  "errors": 18,
   "shifts": [
    "mittags"
   ]
@@ -1880,7 +1880,7 @@
    "fb061f41b127"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 17,
+  "errors": 18,
   "shifts": [
    "abends",
    "mittags",
@@ -3316,7 +3316,7 @@
    "ee2ab6b09280"
   ],
   "error": "<urlopen error timed out>",
-  "errors": 17,
+  "errors": 18,
   "shifts": [
    "mittags"
   ]
@@ -4236,7 +4236,7 @@
    "fe1389b2771d"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 17,
+  "errors": 18,
   "shifts": [
    "abends",
    "mittags",

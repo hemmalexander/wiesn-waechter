@@ -2520,8 +2520,8 @@
    "f9c21d7a82b3",
    "fe1201fbc942"
   ],
-  "error": "[Errno 104] Connection reset by peer",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",
@@ -3259,8 +3259,8 @@
    "ef51ef988ea6",
    "fd2a5918e608"
   ],
-  "error": "The read operation timed out",
-  "errors": 11,
+  "error": null,
+  "errors": 0,
   "shifts": []
  },
  "http://kalbsbraterei.de": {
@@ -3389,8 +3389,8 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": "The read operation timed out",
-  "errors": 6,
+  "error": null,
+  "errors": 0,
   "shifts": []
  },
  "https://www.poschners.de/": {

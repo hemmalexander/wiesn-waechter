@@ -2120,8 +2120,8 @@
    "fef7e325642d",
    "ff32faf8a448"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "<urlopen error [Errno 104] Connection reset by peer>",
+  "errors": 1,
   "shifts": [
    "abends",
    "mittags"

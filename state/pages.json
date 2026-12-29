@@ -1799,7 +1799,7 @@
    "f46c7cdb6a2a"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 70,
+  "errors": 71,
   "shifts": [
    "mittags"
   ]
@@ -1880,7 +1880,7 @@
    "fb061f41b127"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 70,
+  "errors": 71,
   "shifts": [
    "abends",
    "mittags",
@@ -4236,7 +4236,7 @@
    "fe1389b2771d"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 70,
+  "errors": 71,
   "shifts": [
    "abends",
    "mittags",

@@ -1800,7 +1800,7 @@
    "f46c7cdb6a2a"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 98,
+  "errors": 99,
   "shifts": [
    "mittags"
   ]
@@ -1881,7 +1881,7 @@
    "fb061f41b127"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 98,
+  "errors": 99,
   "shifts": [
    "abends",
    "mittags",
@@ -3316,8 +3316,8 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "HTTP Error 500: Internal Server Error",
+  "errors": 1,
   "shifts": [
    "mittags"
   ]
@@ -4237,7 +4237,7 @@
    "fe1389b2771d"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 98,
+  "errors": 99,
   "shifts": [
    "abends",
    "mittags",

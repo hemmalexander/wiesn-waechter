@@ -2700,8 +2700,8 @@
    "f979c2ff515d",
    "fe1201fbc942"
   ],
-  "error": "The read operation timed out",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": []
  },
  "https://fisch-baeda.de/Seite/Reservierung.html": {

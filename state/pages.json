@@ -4060,13 +4060,14 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+  "errors": 1,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ]
+  ],
+  "fail_since": "2026-12-30T21:12:29Z"
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",

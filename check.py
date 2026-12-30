@@ -152,6 +152,16 @@ def line_id(l):
     return hashlib.sha1(l.lower().encode()).hexdigest()[:12]
 
 
+# Diese Seiten sperren den Wächter bei zu häufigen Abrufen zeitweise.
+# Sie werden deshalb nur jeden dritten Durchgang geprüft (alle 15 Min = 4x pro Stunde).
+SLOW_HOSTS = ("loewenbraeuzelt.de", "marstall-oktoberfest.de", "wiesnzelt.de", "kalbsbraterei.de")
+
+
+def slow_due():
+    import time
+    return int(time.time() // 300) % 3 == 0
+
+
 def main():
     if os.environ.get("TESTMAIL") == "true":
         send_mail("Wiesn-Wächter: Testmail", "Wenn du das liest, kommen Wächter-Meldungen direkt bei dir an.")
@@ -164,6 +174,8 @@ def main():
             continue
         group, name, url = row.split("\t")
         if only and group != only:
+            continue
+        if any(h in url for h in SLOW_HOSTS) and not slow_due():
             continue
         old = state.get(url) or {}
         try:

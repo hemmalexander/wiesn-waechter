@@ -1812,10 +1812,11 @@
    "f46c7cdb6a2a"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 60,
+  "errors": 61,
   "shifts": [
    "mittags"
-  ]
+  ],
+  "fail_since": "2026-12-30T21:17:30Z"
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -1893,12 +1894,13 @@
    "fb061f41b127"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 60,
+  "errors": 61,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ]
+  ],
+  "fail_since": "2026-12-30T21:17:31Z"
  },
  "https://www.ochsenbraterei.de/reservierung/": {
   "name": "Ochsenbraterei",
@@ -3329,10 +3331,11 @@
    "ee2ab6b09280"
   ],
   "error": "<urlopen error timed out>",
-  "errors": 60,
+  "errors": 61,
   "shifts": [
    "mittags"
-  ]
+  ],
+  "fail_since": "2026-12-30T21:18:31Z"
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -4060,14 +4063,13 @@
    "f361e0edabde",
    "f42295e91823"
   ],
-  "error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ],
-  "fail_since": "2026-12-30T21:12:29Z"
+  ]
  },
  "https://www.schuetzenfestzelt.com/reservierung/": {
   "name": "Schützen-Festzelt",
@@ -4250,12 +4252,13 @@
    "fe1389b2771d"
   ],
   "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 60,
+  "errors": 61,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ]
+  ],
+  "fail_since": "2026-12-30T21:17:49Z"
  },
  "https://www.gloeckle-wirt.de/platzreservierung-oktoberfest-gloeckle-wirt": {
   "name": "Glöckle Wirt",

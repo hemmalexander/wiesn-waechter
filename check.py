@@ -59,6 +59,9 @@ def send_push(subject, body):
         print("Push fehlgeschlagen:", e)
 
 
+FOOTER = "—\nWiesn-Wächter · Verlauf: https://github.com/hemmalexander/wiesn-waechter/issues"
+
+
 def send_mail(subject, body):
     send_push(subject, body)
     # Immer als GitHub-Issue festhalten (Verlauf)
@@ -162,6 +165,40 @@ def slow_due():
     return int(time.time() // 300) % 3 == 0
 
 
+DOWN_HOURS = 6  # erst melden, wenn eine Seite so lange am Stück nicht abrufbar ist
+
+
+def now_iso():
+    import datetime
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def report_outages(state, recovered):
+    """Eine Mail, wenn Seiten seit Stunden nicht abrufbar sind, und eine, wenn sie wieder gehen."""
+    import datetime
+    now = datetime.datetime.now(datetime.timezone.utc)
+    down = []
+    for v in state.values():
+        fs = v.get("fail_since")
+        if not fs or v.get("down_alerted") or not v.get("error"):
+            continue
+        since = datetime.datetime.strptime(fs, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+        if now - since >= datetime.timedelta(hours=DOWN_HOURS):
+            down.append(v)
+    if down:
+        body = ["Diese Seiten kann der Wächter seit mehr als %d Stunden nicht abrufen." % DOWN_HOURS,
+                "Solange das so ist, bekommst du für sie keine Meldungen. Am besten selbst ab und zu reinschauen.", ""]
+        body += [f"  • {v['name']} ({'Bot-Abwehr' if 'Bot' in (v.get('error') or '') else v.get('error')})" for v in down]
+        body += ["", "Sobald sie wieder gehen, bekommst du eine Entwarnung.", "", FOOTER]
+        send_mail(f"⚠️ Wiesn-Wächter: {len(down)} Seite(n) nicht erreichbar", "\n".join(body))
+        for v in down:
+            v["down_alerted"] = True
+    if recovered:
+        send_mail(f"✅ Wiesn-Wächter: wieder erreichbar: {', '.join(recovered)}"[:150],
+                  "Diese Seiten werden wieder normal geprüft:\n" + "\n".join(f"  • {n}" for n in recovered)
+                  + "\n\nWas sich in der Zwischenzeit geändert hat, wird jetzt nachgemeldet.\n\n" + FOOTER)
+
+
 def main():
     if os.environ.get("TESTMAIL") == "true":
         send_mail("Wiesn-Wächter: Testmail", "Wenn du das liest, kommen Wächter-Meldungen direkt bei dir an.")
@@ -169,6 +206,7 @@ def main():
     only = sys.argv[1] if len(sys.argv) > 1 else None  # "gross" oder "klein"
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     changes = []
+    recovered = []
     for row in (ROOT / "zelte.tsv").read_text().splitlines():
         if not row.strip():
             continue
@@ -183,6 +221,7 @@ def main():
         except Exception as e:  # Seite down: merken, aber nicht melden
             print(f"FEHLER {name}: {e}")
             old.update(name=name, error=str(e)[:200], errors=old.get("errors", 0) + 1)
+            old.setdefault("fail_since", now_iso())
             old.setdefault("hash", ""); old.setdefault("text", "")
             state[url] = old
             continue
@@ -213,12 +252,16 @@ def main():
                     kind = "SCHICHT"
                 changes.append((kind, name, url, new, shifts_in(ctx) or page_shifts, added))
             seen |= {line_id(l) for l in lines}
+        if old.get("down_alerted"):
+            recovered.append(name)
         state[url] = {"name": name, "hash": hashlib.sha256(text.encode()).hexdigest(), "text": text,
                       "seen": sorted(seen)[-5000:], "error": None, "errors": 0,
                       "shifts": sorted(shifts_in([l for l in lines if RELEVANT.search(l) and not only_past_dates(l)]))}
         print(f"ok {name}")
     STATE.parent.mkdir(exist_ok=True)
+    report_outages(state, recovered)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+    (STATE.parent / "heartbeat.txt").write_text(now_iso() + "\n")  # für den Ausfall-Wächter
     if not changes:
         return
     rank = {"OFFEN": 0, "SCHICHT": 1, "SPONTAN": 2, "DATUM": 3, "ÄNDERUNG": 4}

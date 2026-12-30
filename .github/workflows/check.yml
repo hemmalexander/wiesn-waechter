@@ -49,7 +49,7 @@ jobs:
             start=$(date +%s)
             echo "=== Durchgang $i: $(date -u +%H:%M) UTC ==="
             python3 check.py || echo "check.py fehlgeschlagen"
-            git add state/pages.json
+            git add state/
             if ! git diff --cached --quiet; then
               git commit -q -m "Stand aktualisiert"
               for t in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done

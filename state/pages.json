@@ -1811,12 +1811,11 @@
    "f4265aa1f3c6",
    "f46c7cdb6a2a"
   ],
-  "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 61,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "mittags"
-  ],
-  "fail_since": "2026-12-30T21:17:30Z"
+  ]
  },
  "https://www.marstall-oktoberfest.de/reservieren.html": {
   "name": "Marstall Festzelt",
@@ -1893,14 +1892,13 @@
    "fa8b0821f6dd",
    "fb061f41b127"
   ],
-  "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 61,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ],
-  "fail_since": "2026-12-30T21:17:31Z"
+  ]
  },
  "https://www.ochsenbraterei.de/reservierung/": {
   "name": "Ochsenbraterei",
@@ -3330,12 +3328,11 @@
    "ec2b69e17815",
    "ee2ab6b09280"
   ],
-  "error": "<urlopen error timed out>",
-  "errors": 61,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "mittags"
-  ],
-  "fail_since": "2026-12-30T21:18:31Z"
+  ]
  },
  "https://muenchner-knoedelei.de/": {
   "name": "Münchner Knödelei",
@@ -4251,14 +4248,13 @@
    "fb20132f0772",
    "fe1389b2771d"
   ],
-  "error": "Bot-Prüfseite statt Inhalt",
-  "errors": 61,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ],
-  "fail_since": "2026-12-30T21:17:49Z"
+  ]
  },
  "https://www.gloeckle-wirt.de/platzreservierung-oktoberfest-gloeckle-wirt": {
   "name": "Glöckle Wirt",

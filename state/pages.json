@@ -4112,11 +4112,12 @@
    "f6f4151a43f4",
    "fc984cc00e31"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "The read operation timed out",
+  "errors": 1,
   "shifts": [
    "mittags"
-  ]
+  ],
+  "fail_since": "2026-12-31T22:08:43Z"
  },
  "https://www.floesserstadl.de/": {
   "name": "Bartls Flößerstadl",

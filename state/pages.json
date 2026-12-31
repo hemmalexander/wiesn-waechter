@@ -1232,9 +1232,10 @@
    "f1ff412b0e51",
    "fc78a3046949"
   ],
-  "error": null,
-  "errors": 0,
-  "shifts": []
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1,
+  "shifts": [],
+  "fail_since": "2026-12-31T04:35:15Z"
  },
  "https://www.feinkost-kaefer.de/wiesn-schaenke": {
   "name": "Käfer Wies'n-Schänke",

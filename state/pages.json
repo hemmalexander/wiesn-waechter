@@ -2885,13 +2885,14 @@
    "fd99c689d7ad",
    "ff60ef769dc9"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "HTTP Error 502: Bad Gateway",
+  "errors": 1,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ]
+  ],
+  "fail_since": "2026-12-31T23:33:29Z"
  },
  "https://haxnbraterei.de/": {
   "name": "Haxnbraterei",

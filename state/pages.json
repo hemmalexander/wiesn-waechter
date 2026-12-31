@@ -1233,7 +1233,7 @@
    "fc78a3046949"
   ],
   "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 1,
+  "errors": 2,
   "shifts": [],
   "fail_since": "2026-12-31T04:35:15Z"
  },

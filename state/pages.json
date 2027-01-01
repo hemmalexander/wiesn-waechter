@@ -3418,9 +3418,10 @@
    "f98cd2888c04",
    "fe1201fbc942"
   ],
-  "error": null,
-  "errors": 0,
-  "shifts": []
+  "error": "HTTP Error 500: Internal Server Error",
+  "errors": 1,
+  "shifts": [],
+  "fail_since": "2027-01-01T19:07:51Z"
  },
  "https://www.poschners.de/": {
   "name": "Poschner Hühner- und Entenbraterei",

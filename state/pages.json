@@ -3740,8 +3740,8 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "errors": 3,
+  "error": "<urlopen error timed out>",
+  "errors": 4,
   "shifts": [
    "abends"
   ],

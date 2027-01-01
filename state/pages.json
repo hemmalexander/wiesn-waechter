@@ -3740,12 +3740,11 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "<urlopen error timed out>",
-  "errors": 3,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends"
-  ],
-  "fail_since": "2027-01-01T01:10:06Z"
+  ]
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",

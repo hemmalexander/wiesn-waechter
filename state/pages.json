@@ -3740,12 +3740,11 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": "The read operation timed out",
-  "errors": 7,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends"
-  ],
-  "fail_since": "2027-01-01T00:20:16Z"
+  ]
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",

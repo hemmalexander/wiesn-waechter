@@ -3740,11 +3740,12 @@
    "febd396d7215",
    "ff7bed331624"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "errors": 1,
   "shifts": [
    "abends"
-  ]
+  ],
+  "fail_since": "2027-01-01T01:00:07Z"
  },
  "https://www.schichtl.de/wirtshaus/": {
   "name": "Wirtshaus im Schichtl",

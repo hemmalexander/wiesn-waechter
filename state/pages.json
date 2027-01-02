@@ -1779,12 +1779,13 @@
    "fce3d8aece49",
    "fff7c4808c96"
   ],
-  "error": null,
-  "errors": 0,
+  "error": "HTTP Error 503: Service Unavailable",
+  "errors": 1,
   "shifts": [
    "abends",
    "nachmittags"
-  ]
+  ],
+  "fail_since": "2027-01-02T18:37:58Z"
  },
  "https://www.loewenbraeuzelt.de/reservierungen/": {
   "name": "Löwenbräu-Festzelt",

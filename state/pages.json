@@ -2672,14 +2672,13 @@
    "fde07f39a2c8",
    "fefc218347c5"
   ],
-  "error": "The read operation timed out",
-  "errors": 1,
+  "error": null,
+  "errors": 0,
   "shifts": [
    "abends",
    "mittags",
    "nachmittags"
-  ],
-  "fail_since": "2027-01-02T14:57:48Z"
+  ]
  },
  "https://cafe-theres.de/reservieren/": {
   "name": "Café Theres",
